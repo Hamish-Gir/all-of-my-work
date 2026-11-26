@@ -1,0 +1,108 @@
+ARCHIVE	.DS_Store	_archive/.DS_Store
+ARCHIVE	stripped_worldgen_datapack/.DS_Store	_archive/stripped_worldgen_datapack/.DS_Store
+ARCHIVE	stripped_worldgen_datapack/data/.DS_Store	_archive/stripped_worldgen_datapack/data/.DS_Store
+ARCHIVE	stripped_worldgen_datapack/data/minecraft/.DS_Store	_archive/stripped_worldgen_datapack/data/minecraft/.DS_Store
+ARCHIVE	stripped_worldgen_datapack/data/minecraft/worldgen/.DS_Store	_archive/stripped_worldgen_datapack/data/minecraft/worldgen/.DS_Store
+ARCHIVE	stuff/.DS_Store	_archive/stuff/.DS_Store
+ARCHIVE	stuff/programming challenges/.DS_Store	_archive/stuff/programming challenges/.DS_Store
+ARCHIVE	TORCH TESTING/Cat-faces-dataset-master/.DS_Store	_archive/TORCH TESTING/Cat-faces-dataset-master/.DS_Store
+ARCHIVE	bruh.py	_archive/bruh.py
+ARCHIVE	gen/test.py	_archive/gen/test.py
+ARCHIVE	attempt/testXVII.py	_archive/attempt/testXVII.py
+ARCHIVE	tother stuff/Untitled-1.py	_archive/tother stuff/Untitled-1.py
+ARCHIVE	stuff/house coding/1.py	_archive/stuff/house coding/1.py
+ARCHIVE	stuff/classwork/20 markers/1.py	_archive/stuff/classwork/20 markers/1.py
+ARCHIVE	stuff/classwork/topic 2/2.2.2/etc/SUB-PROGRAM.py	_archive/stuff/classwork/topic 2/2.2.2/etc/SUB-PROGRAM.py
+ARCHIVE	stuff/misc	_archive/stuff/misc
+ARCHIVE	stuff/build	_archive/stuff/build
+ARCHIVE	stuff/dist	_archive/stuff/dist
+ARCHIVE	stuff/work	_archive/stuff/work
+ARCHIVE	stuff/turtle challenges	_archive/stuff/turtle challenges
+FILE	3-dee.py	games-and-graphics/terminal/ascii_3d_projection.py
+FILE	LinearRegression.py	machine-learning/classical/linear_regression_scratch.py
+FILE	Logistic Regression.py	machine-learning/classical/logistic_regression_scratch.py
+FILE	Superawesomemarkovchain.py	ai-experiments/markov/markov_chain_wikipedia.py
+FILE	attempt/TESTXIV.py	minecraft/minecraft_worldgen_stripper.py
+FILE	attempt/TESTXV.py	macos-tools/sensors/imu_physics_simulation.py
+FILE	attempt/attempyatsomething.py	machine-learning/classical/torch_sigmoid_classifier.py
+FILE	attempt/test.py	macos-tools/sensors/lid_angle_guessing_game.py
+FILE	attempt/test2.py	macos-tools/sensors/multitouch_scroll_control.py
+FILE	attempt/test3.py	macos-tools/sensors/lid_angle_rich_monitor.py
+FILE	attempt/test4.py	macos-tools/sensors/audio_scroll_control.py
+FILE	attempt/test5.py	macos-tools/sensors/ambient_light_sensor.py
+FILE	attempt/test6.py	games-and-graphics/interactive/dungeon_map_generator.py
+FILE	attempt/test7.py	games-and-graphics/interactive/raycaster.py
+FILE	attempt/test8.py	games-and-graphics/interactive/line_drawing_test.py
+FILE	attempt/test9.py	macos-tools/sensors/imu_accelerometer.py
+FILE	attempt/testX.py	games-and-graphics/interactive/pseudo_3d_rectangles.py
+FILE	attempt/testXI.py	macos-tools/sensors/imu_mouse_control.py
+FILE	attempt/testXII.py	macos-tools/sensors/imu_lid_pygame.py
+FILE	attempt/testXIII.py	games-and-graphics/interactive/pygame_clock.py
+FILE	attempt/testXVI.py	games-and-graphics/terminal/terminal_wave_animation.py
+FILE	ayay.py	games-and-graphics/interactive/arcade_mouse_tracking.py
+FILE	crapcalc.py	games-and-graphics/terminal/terminal_graph_animation.py
+FILE	followsPEP8fine.py	education/exercises/pep8_joke.py
+FILE	model_weights.json	machine-learning/classical/model_weights.json
+FILE	noise?.py	games-and-graphics/image-processing/cellular_automaton_image.py
+FILE	stuff/data.txt	education/exercises/textfile_example/data.txt
+FILE	stuff/iuerghjigdbjiopdf.py	education/exercises/string_slice_demo.py
+FILE	stuff/lidangle.py	macos-tools/sensors/lid_angle_monitor.py
+FILE	stuff/nsspeechsynth.py	macos-tools/sensors/speech_synthesis.py
+FILE	stuff/quasrt=adj.py	education/exercises/fetch_execute_calculator.py
+FILE	stuff/setup.py	macos-tools/menubar-apps/thor/setup.py
+FILE	stuff/test.py	education/exercises/seconds_in_a_day.py
+FILE	stuff/tpadtest.py	macos-tools/sensors/trackpad_haptics.py
+FILE	test.png	games-and-graphics/image-processing/test.png
+FILE	tother stuff/markovchain.py	ai-experiments/markov/markov_text_basic.py
+FILE	tother stuff/neat	macos-tools/sensors/trackpad_force_monitor.py
+FILE	tother stuff/r30.py	games-and-graphics/interactive/rule_30_automaton.py
+FILE	zzzughh/imageBS.py	games-and-graphics/image-processing/checkerboard_image_filter.py
+FILE	zzzughh/mleh.py	ai-experiments/markov/image_markov_chain.py
+FILE	zzzughh/wall.png	games-and-graphics/image-processing/wall.png
+BULK	STUDENT_CODE	education/student-code
+BULK	TORCH TESTING	machine-learning/torch-cats
+BULK	attempt/dataset-part1	machine-learning/datasets/cat-faces-part1
+BULK	data/FashionMNIST	machine-learning/datasets/FashionMNIST
+BULK	gen	machine-learning/classical
+BULK	stripped_worldgen_datapack	minecraft/stripped_worldgen_datapack
+BULK	stuff/0 Workbook Code Files	education/workbook
+BULK	stuff/20markers	education/exam-practice
+BULK	stuff/application :)	macos-tools/menubar-apps/thor
+BULK	stuff/cat :3	macos-tools/menubar-apps/cat-facts
+BULK	stuff/classwork	education/classwork
+BULK	stuff/fuckeryshittery	macos-tools/menubar-apps/experiments
+BULK	stuff/programming challenges	practice/challenges
+BULK	stuff/sorting	practice/algorithms
+BULK	stuff/textfileexample	education/exercises/textfile_example
+BULK	zlmshtuff	ai-experiments/local-llm
+BULK	zzzai	ai-experiments/biggan
+BULK	zzzzgenuinegame	games-and-graphics/snake
+RENAME	ai-experiments/biggan/yipeee.py	ai-experiments/biggan/biggan_image_gui.py
+RENAME	ai-experiments/local-llm/m.py	ai-experiments/local-llm/llm_calculator_gui.py
+RENAME	ai-experiments/local-llm/test.py	ai-experiments/local-llm/llm_chat_terminal.py
+RENAME	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/1.py	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/age_from_birth_year.py
+RENAME	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/2.py	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/add_two_numbers.py
+RENAME	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/3.py	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/cylinder_surface_area.py
+RENAME	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/4.py	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/voting_age_check.py
+RENAME	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/5.py	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/odd_even_check.py
+RENAME	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/6.py	education/classwork/topic 2/2.2.2/work/work1 (seq. select)/password_check.py
+RENAME	education/classwork/topic 2/2.2.2/work/work2 (iteration)/1.py	education/classwork/topic 2/2.2.2/work/work2 (iteration)/odd_numbers_1_to_20.py
+RENAME	education/classwork/topic 2/2.2.2/work/work2 (iteration)/2.py	education/classwork/topic 2/2.2.2/work/work2 (iteration)/times_tables.py
+RENAME	education/classwork/topic 2/2.2.2/work/work2 (iteration)/3.py	education/classwork/topic 2/2.2.2/work/work2 (iteration)/countdown_timer.py
+RENAME	education/classwork/topic 2/2.2.2/work/work2 (iteration)/4.py	education/classwork/topic 2/2.2.2/work/work2 (iteration)/number_guessing_game.py
+RENAME	education/classwork/topic 2/2.2.2/work/work2 (iteration)/5.py	education/classwork/topic 2/2.2.2/work/work2 (iteration)/number_stats_loop.py
+RENAME	games-and-graphics/snake/Untitled.png	games-and-graphics/snake/snake_sprite.png
+RENAME	games-and-graphics/snake/main.py	games-and-graphics/snake/snake_arcade.py
+RENAME	games-and-graphics/snake/testing.py	games-and-graphics/snake/snake_terminal.py
+RENAME	machine-learning/classical/Logistic Regression but AWESOME.py	machine-learning/classical/logistic_regression_mlp.py
+RENAME	machine-learning/torch-cats/1.py	machine-learning/torch-cats/dcgan_cat_faces.py
+RENAME	macos-tools/menubar-apps/cat-facts/cat.py	macos-tools/menubar-apps/cat-facts/cat_fact_menubar_app.py
+RENAME	macos-tools/menubar-apps/cat-facts/cat2.py	macos-tools/menubar-apps/cat-facts/cat_breed_api_demo.py
+RENAME	macos-tools/menubar-apps/cat-facts/test.py	macos-tools/menubar-apps/cat-facts/cat_image_menubar_app.py
+RENAME	macos-tools/menubar-apps/experiments/Finn.py	macos-tools/menubar-apps/experiments/tax_joke.py
+RENAME	macos-tools/menubar-apps/experiments/balls.py	macos-tools/menubar-apps/experiments/rumps_menu_demo.py
+RENAME	macos-tools/menubar-apps/experiments/test.py	macos-tools/menubar-apps/experiments/thor_status_menubar.py
+RENAME	macos-tools/menubar-apps/experiments/test2.py	macos-tools/menubar-apps/experiments/thor_random_menubar.py
+RENAME	macos-tools/menubar-apps/experiments/testthethird.py	macos-tools/menubar-apps/experiments/thor_advisory_menubar.py
+RENAME	macos-tools/menubar-apps/thor/final.py	macos-tools/menubar-apps/thor/thor_menubar_app.py
+RENAME	practice/algorithms/Standard Algo.py	practice/algorithms/search_and_sort.py
