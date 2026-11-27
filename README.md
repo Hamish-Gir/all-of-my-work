@@ -1,4 +1,5 @@
 # actualremovecs — organised
+I USED OPENCODE TO PUSH THIS TO GITHUB
 
 The code was sorted from the old cryptic folders (`attempt/`, `stuff/`, `TORCH TESTING/`, `zzz…`) into topic-based categories. Numbered filenames (challenges, workbook questions, `Q05…`) were deliberately preserved.
 
